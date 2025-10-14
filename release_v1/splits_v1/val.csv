@@ -1,0 +1,296 @@
+area_km2,lon,lat,year,visitors_lag1,visitors_lag2,visitors_lag3,country,iucn_cat,governance,iso3,wdpaid,visitors,pa_name,year_idx
+2844.630503,1.527,11.23,2016,8582.0,6315.0,6688.0,Benin,II,Not Reported,BEN,597.0,6484,Boucle de la Pendjari,7
+585.793119,40.008,8.997,2016,11914.0,10248.0,11897.0,Ethiopia,II,Federal or national ministry or agency,ETH,652.0,4472,Awash,24
+489.1099543,38.24,13.256,2016,22457.0,22020.0,15948.0,Ethiopia,II,Federal or national ministry or agency,ETH,653.0,25999,Simien National Park,22
+489.1099543,38.24,13.256,2017,25999.0,22457.0,22020.0,Ethiopia,II,Federal or national ministry or agency,ETH,653.0,13174,Simien National Park,23
+4769.939179,-1.76973097,9.6359469,2016,17750.0,13500.0,12500.0,Ghana,II,Federal or national ministry or agency,GHA,669.0,16868,Mole National Park,17
+4769.939179,-1.76973097,9.6359469,2017,16868.0,17750.0,13500.0,Ghana,II,Federal or national ministry or agency,GHA,669.0,17758,Mole National Park,18
+1871.794935,-2.38244328,8.4640315,2016,0.0,78.0,56.0,Ghana,II,Federal or national ministry or agency,GHA,671.0,142,Bui National Park,9
+1871.794935,-2.38244328,8.4640315,2017,142.0,0.0,78.0,Ghana,II,Federal or national ministry or agency,GHA,671.0,67,Bui National Park,10
+316.3283017,-3.08339701,6.4879857,2016,208.0,196.0,26.0,Ghana,II,Federal or national ministry or agency,GHA,672.0,234,BIA,9
+316.3283017,-3.08339701,6.4879857,2017,234.0,208.0,196.0,Ghana,II,Federal or national ministry or agency,GHA,672.0,71,BIA,10
+13380.52676,38.767,-2.77,2016,75200.0,103200.0,153200.0,Kenya,II,Federal or national ministry or agency,KEN,752.0,84300,Tsavo East,49
+13380.52676,38.767,-2.77,2017,84300.0,75200.0,103200.0,Kenya,II,Federal or national ministry or agency,KEN,752.0,120500,Tsavo East,50
+871.3256583,38.198,0.107,2016,17300.0,19200.0,14700.0,Kenya,II,Federal or national ministry or agency,KEN,755.0,19800,Meru,47
+871.3256583,38.198,0.107,2017,19800.0,17300.0,19200.0,Kenya,II,Federal or national ministry or agency,KEN,755.0,16700,Meru,48
+772.3150594,36.68,-0.38,2016,34700.0,43800.0,50100.0,Kenya,II,Federal or national ministry or agency,KEN,756.0,41300,Aberdare,49
+772.3150594,36.68,-0.38,2017,41300.0,34700.0,43800.0,Kenya,II,Federal or national ministry or agency,KEN,756.0,43700,Aberdare,50
+593.4935884,37.336,-0.121,2016,18500.0,20200.0,24600.0,Kenya,Not Reported,Federal or national ministry or agency,KEN,757.0,19100,Mount Kenya,49
+593.4935884,37.336,-0.121,2017,19100.0,18500.0,20200.0,Kenya,Not Reported,Federal or national ministry or agency,KEN,757.0,20200,Mount Kenya,50
+387.4426262,37.242,-2.638,2016,86940.0,117017.0,141200.0,Kenya,II,Federal or national ministry or agency,KEN,758.0,114709,Amboseli,39
+387.4426262,37.242,-2.638,2017,114709.0,86940.0,117017.0,Kenya,II,Federal or national ministry or agency,KEN,758.0,145500,Amboseli,40
+193.4899243,39.398,-4.255,2016,17200.0,17600.0,23200.0,Kenya,II,Federal or national ministry or agency,KEN,759.0,21200,Shimba Hills,44
+193.4899243,39.398,-4.255,2017,21200.0,17200.0,17600.0,Kenya,II,Federal or national ministry or agency,KEN,759.0,24000,Shimba Hills,45
+116.3129893,36.855,-1.375,2016,133100.0,131800.0,154700.0,Kenya,II,Federal or national ministry or agency,KEN,761.0,153100,Nairobi,13
+116.3129893,36.855,-1.375,2017,153100.0,133100.0,131800.0,Kenya,II,Federal or national ministry or agency,KEN,761.0,154500,Nairobi,14
+190.3575819,36.097,-0.394,2016,188900.0,226000.0,262500.0,Kenya,II,Federal or national ministry or agency,KEN,762.0,214700,Lake Nakuru,44
+190.3575819,36.097,-0.394,2017,214700.0,188900.0,226000.0,Kenya,II,Federal or national ministry or agency,KEN,762.0,216000,Lake Nakuru,45
+55.67615362,39.362,-4.716,2016,24800.0,29700.0,44700.0,Kenya,II,Federal or national ministry or agency,KEN,763.0,33900,Kisite,39
+55.67615362,39.362,-4.716,2017,33900.0,24800.0,29700.0,Kenya,II,Federal or national ministry or agency,KEN,763.0,38400,Kisite,40
+13.30526141,40.141,-3.256,2016,29300.0,28900.0,41900.0,Kenya,II,Federal or national ministry or agency,KEN,765.0,31500,Malindi,44
+13.30526141,40.141,-3.256,2017,31500.0,29300.0,28900.0,Kenya,II,Federal or national ministry or agency,KEN,765.0,31600,Malindi,45
+3113.574596,33.84750016,-10.5677143,2016,1162.0,1424.0,12640.0,Malawi,II,Federal or national ministry or agency,MWI,779.0,1300,Nyika,4
+3113.574596,33.84750016,-10.5677143,2017,1300.0,1162.0,1424.0,Malawi,II,Federal or national ministry or agency,MWI,779.0,1401,Nyika,5
+2374.816448,33.1333839,-12.9221707,2016,1675.0,1453.0,1415.0,Malawi,II,Federal or national ministry or agency,MWI,780.0,3222,Kasungu,4
+2374.816448,33.1333839,-12.9221707,2017,3222.0,1675.0,1453.0,Malawi,II,Federal or national ministry or agency,MWI,780.0,1599,Kasungu,5
+5861.335279,4.286,9.999,2016,3076.0,929.0,7730.0,Nigeria,II,Federal or national ministry or agency,NGA,819.0,2998,Kainji Lake,15
+5861.335279,4.286,9.999,2017,2998.0,3076.0,929.0,Nigeria,II,Federal or national ministry or agency,NGA,819.0,2774,Kainji Lake,16
+1027.01272,30.7092803,-1.6371523,2016,36862.0,30846.0,29687.0,Rwanda,II,Federal or national ministry or agency,RWA,862.0,41797,Akagera National Park,40
+1027.01272,30.7092803,-1.6371523,2017,41797.0,36862.0,30846.0,Rwanda,II,Federal or national ministry or agency,RWA,862.0,44054,Akagera National Park,41
+19171.61301,31.48342733,-24.0127807,2016,1659793.0,1556916.0,1450481.0,South Africa,Not Reported,Federal or national ministry or agency,ZAF,873.0,1767218,Kruger National Park,11
+19171.61301,31.48342733,-24.0127807,2017,1767218.0,1659793.0,1556916.0,South Africa,Not Reported,Federal or national ministry or agency,ZAF,873.0,1817724,Kruger National Park,12
+9589.55021,20.3650007,-25.6824277,2016,40086.0,32969.0,30383.0,South Africa,Not Reported,Federal or national ministry or agency,ZAF,874.0,44211,Kalahari Gemsbok National Park,11
+9589.55021,20.3650007,-25.6824277,2017,44211.0,40086.0,32969.0,South Africa,Not Reported,Federal or national ministry or agency,ZAF,874.0,48221,Kalahari Gemsbok National Park,12
+1377.416248,25.60800485,-33.3933901,2016,204811.0,186111.0,161668.0,South Africa,Not Reported,Federal or national ministry or agency,ZAF,875.0,231464,Addo Elephant National Park,11
+1377.416248,25.60800485,-33.3933901,2017,231464.0,204811.0,186111.0,South Africa,Not Reported,Federal or national ministry or agency,ZAF,875.0,265585,Addo Elephant National Park,12
+202.4724893,25.45429413,-32.196518,2016,24426.0,23484.0,20529.0,South Africa,Not Reported,Federal or national ministry or agency,ZAF,877.0,26853,Mountain Zebra National Park,11
+202.4724893,25.45429413,-32.196518,2017,26853.0,24426.0,23484.0,South Africa,Not Reported,Federal or national ministry or agency,ZAF,877.0,27965,Mountain Zebra National Park,12
+493.5374071,20.15456645,-28.5297228,2016,69990.0,68366.0,60362.0,South Africa,Not Reported,Federal or national ministry or agency,ZAF,878.0,69894,Augrabies Falls National Park,12
+493.5374071,20.15456645,-28.5297228,2017,69894.0,69990.0,68366.0,South Africa,Not Reported,Federal or national ministry or agency,ZAF,878.0,68131,Augrabies Falls National Park,13
+330.9424414,28.66421227,-28.4929532,2016,55001.0,46080.0,42390.0,South Africa,Not Reported,Federal or national ministry or agency,ZAF,879.0,58665,Golden Gate Highlands National Park,12
+330.9424414,28.66421227,-28.4929532,2017,58665.0,55001.0,46080.0,South Africa,Not Reported,Federal or national ministry or agency,ZAF,879.0,58795,Golden Gate Highlands National Park,13
+1257.887003,23.39622904,-33.9376014,2016,376458.0,331788.0,267786.0,South Africa,Not Reported,Federal or national ministry or agency,ZAF,881.0,442799,Garden Route National park,11
+1257.887003,23.39622904,-33.9376014,2017,442799.0,376458.0,331788.0,South Africa,Not Reported,Federal or national ministry or agency,ZAF,881.0,494632,Garden Route National park,12
+34.13735923,20.46617164,-34.0667447,2016,17611.0,13964.0,14447.0,South Africa,Not Reported,Federal or national ministry or agency,ZAF,882.0,19553,Bontebok National Park,12
+34.13735923,20.46617164,-34.0667447,2017,19553.0,17611.0,13964.0,South Africa,Not Reported,Federal or national ministry or agency,ZAF,882.0,21901,Bontebok National Park,13
+50991.17967,15.32924592,-24.5478111,2017,23808.0,37992.0,58813.0,Namibia,II,Federal or national ministry or agency,NAM,883.0,47824,Namib Naukluft Park,1
+23063.38832,15.89797078,-18.945424,2017,158846.0,75999.0,117257.0,Namibia,II,Federal or national ministry or agency,NAM,884.0,163629,Etosha,1
+16906.22385,12.79528664,-19.2665472,2017,0.0,0.0,1819.0,Namibia,II,Federal or national ministry or agency,NAM,885.0,0,Skeleton Coast,1
+397.779363,17.28511181,-20.4047079,2017,32079.0,23592.0,17324.0,Namibia,II,Federal or national ministry or agency,NAM,887.0,37707,Waterberg Plateau,1
+13067.50518,34.78478297,-2.3383817,2016,372986.0,402567.0,452485.0,Tanzania,II,Federal or national ministry or agency,TZA,916.0,375775,Serengeti National Park,12
+13067.50518,34.78478297,-2.3383817,2017,375775.0,372986.0,402567.0,Tanzania,II,Federal or national ministry or agency,TZA,916.0,383972,Serengeti National Park,13
+20152.3067,34.42477503,-7.8383946,2016,18961.0,20208.0,21766.0,Tanzania,II,Federal or national ministry or agency,TZA,917.0,24191,Ruaha National Park,12
+20152.3067,34.42477503,-7.8383946,2017,24191.0,18961.0,20208.0,Tanzania,II,Federal or national ministry or agency,TZA,917.0,23378,Ruaha National Park,13
+3352.568633,37.23232311,-7.4261175,2016,52428.0,53601.0,45888.0,Tanzania,II,Federal or national ministry or agency,TZA,919.0,60926,Mikumi National Park,12
+3352.568633,37.23232311,-7.4261175,2017,60926.0,52428.0,53601.0,Tanzania,II,Federal or national ministry or agency,TZA,919.0,53687,Mikumi National Park,13
+2843.444626,36.09992217,-4.1590431,2016,175175.0,174866.0,165949.0,Tanzania,II,Federal or national ministry or agency,TZA,920.0,208658,Tarangire National Park,12
+2843.444626,36.09992217,-4.1590431,2017,208658.0,175175.0,174866.0,Tanzania,II,Federal or national ministry or agency,TZA,920.0,228782,Tarangire National Park,13
+4206.919254,31.29453015,-6.9248035,2016,3645.0,4469.0,4275.0,Tanzania,II,Federal or national ministry or agency,TZA,921.0,4225,Katavi National Park,12
+4206.919254,31.29453015,-6.9248035,2017,4225.0,3645.0,4469.0,Tanzania,II,Federal or national ministry or agency,TZA,921.0,3100,Katavi National Park,13
+480.1085973,31.84368132,-2.3286292,2016,948.0,1109.0,908.0,Tanzania,II,Federal or national ministry or agency,TZA,923.0,1172,Rubondo National Park,12
+480.1085973,31.84368132,-2.3286292,2017,1172.0,948.0,1109.0,Tanzania,II,Federal or national ministry or agency,TZA,923.0,985,Rubondo National Park,13
+642.8588629,35.74621447,-3.6057902,2016,154628.0,180760.0,187773.0,Tanzania,II,Federal or national ministry or agency,TZA,924.0,161685,Lake Manyara National Park,12
+642.8588629,35.74621447,-3.6057902,2017,161685.0,154628.0,180760.0,Tanzania,II,Federal or national ministry or agency,TZA,924.0,174583,Lake Manyara National Park,13
+343.6637099,36.81118438,-3.258384,2016,55797.0,68215.0,71930.0,Tanzania,II,Federal or national ministry or agency,TZA,925.0,60177,Arusha National Park,12
+343.6637099,36.81118438,-3.258384,2017,60177.0,55797.0,68215.0,Tanzania,II,Federal or national ministry or agency,TZA,925.0,64070,Arusha National Park,13
+56.14864131,29.62421015,-4.6872575,2016,1618.0,1860.0,1771.0,Tanzania,II,Federal or national ministry or agency,TZA,926.0,1914,Gombe National Park,12
+56.14864131,29.62421015,-4.6872575,2017,1914.0,1618.0,1860.0,Tanzania,II,Federal or national ministry or agency,TZA,926.0,1970,Gombe National Park,13
+3903.829393,31.81,2.26,2016,65366.0,66844.0,70798.0,Uganda,II,Federal or national ministry or agency,UGA,956.0,75360,Murchison Falls National Park,15
+3903.829393,31.81,2.26,2017,75360.0,65366.0,66844.0,Uganda,II,Federal or national ministry or agency,UGA,956.0,93256,Murchison Falls National Park,16
+211000000000000.0,30.029,-0.095,2016,72964.0,66884.0,70798.0,Uganda,II,Federal or national ministry or agency,UGA,957.0,85905,Queen Elizabeth National Park,16
+211000000000000.0,30.029,-0.095,2017,85905.0,72964.0,66884.0,Uganda,II,Federal or national ministry or agency,UGA,957.0,81660,Queen Elizabeth National Park,17
+3255.811809,22.60756696,-14.5255657,2016,602.0,781.0,425.0,Zambia,II,Federal or national ministry or agency,ZMB,1089.0,744,Liuwa Plain National Park,4
+3255.811809,22.60756696,-14.5255657,2017,744.0,602.0,781.0,Zambia,II,Federal or national ministry or agency,ZMB,1089.0,1166,Liuwa Plain National Park,5
+1511.069884,35.108,-1.473,2016,146900.0,166000.0,103600.0,Kenya,II,Federal or national ministry or agency,KEN,1297.0,146300,Masai Mara,31
+1511.069884,35.108,-1.473,2017,146300.0,146900.0,166000.0,Kenya,II,Federal or national ministry or agency,KEN,1297.0,172700,Masai Mara,32
+1696.831602,46.933,-16.225,2016,4165.0,3660.0,4421.0,Madagascar,II,Not Reported,MDG,1299.0,4883,Ankarafantsika,14
+1696.831602,46.933,-16.225,2017,4883.0,4165.0,3660.0,Madagascar,II,Not Reported,MDG,1299.0,4478,Ankarafantsika,15
+2402.584859,10.473,9.83,2016,21944.0,22083.0,32684.0,Nigeria,IV,Sub-national ministry or agency,NGA,1332.0,26682,Yankari,3
+9.940966968,13.97823323,-21.7850846,2017,49948.0,43697.0,47709.0,Namibia,IV,Federal or national ministry or agency,NAM,1361.0,58550,Cape Cross,1
+40.16120271,16.96288544,-22.528942,2017,22446.0,0.0,20333.0,Namibia,II,Federal or national ministry or agency,NAM,1362.0,14082,Daan Viljoen,1
+2876.889458,33.71,3.79,2016,5663.0,4091.0,2890.0,Uganda,VI,Federal or national ministry or agency,UGA,1369.0,7824,Kidepo Valley National Park,16
+2876.889458,33.71,3.79,2017,7824.0,5663.0,4091.0,Uganda,VI,Federal or national ministry or agency,UGA,1369.0,11018,Kidepo Valley National Park,17
+3282.290232,38.26190726,-4.1722579,2016,2468.0,1810.0,1806.0,Tanzania,IV,Federal or national ministry or agency,TZA,1402.0,2055,Mkomazi National Park,6
+3282.290232,38.26190726,-4.1722579,2017,2055.0,2468.0,1810.0,Tanzania,IV,Federal or national ministry or agency,TZA,1402.0,2294,Mkomazi National Park,7
+540.4505274,30.391,0.925,2016,598.0,564.0,622.0,Uganda,III,Federal or national ministry or agency,UGA,1440.0,761,Toro-Semliki,6
+540.4505274,30.391,0.925,2017,761.0,598.0,564.0,Uganda,III,Federal or national ministry or agency,UGA,1440.0,651,Toro-Semliki,7
+368.8447584,31.0,-0.65,2016,24979.0,26980.0,24057.0,Uganda,II,Federal or national ministry or agency,UGA,1441.0,26012,Lake Mburo National Park,17
+368.8447584,31.0,-0.65,2017,26012.0,24979.0,26980.0,Uganda,II,Federal or national ministry or agency,UGA,1441.0,30403,Lake Mburo National Park,18
+1834.885245,1.254,10.912,2017,6825.0,6074.0,4562.0,Benin,VI,Not Reported,BEN,2253.0,6000,Pendjari National park,1
+1879.440211,36.234,5.609,2017,8447.0,9277.0,6227.0,Ethiopia,II,Sub-national ministry or agency,ETH,2277.0,452,Mago,22
+344.638031,37.667,5.977,2016,27804.0,25781.0,22625.0,Ethiopia,II,Federal or national ministry or agency,ETH,2278.0,40246,Nechisar,25
+344.638031,37.667,5.977,2017,40246.0,27804.0,25781.0,Ethiopia,II,Federal or national ministry or agency,ETH,2278.0,23348,Nechisar,26
+924.1656133,38.54,7.535,2016,12392.0,13636.0,9740.0,Ethiopia,II,Federal or national ministry or agency,ETH,2279.0,13444,Abijatta-Shalla,25
+924.1656133,38.54,7.535,2017,13444.0,12392.0,13636.0,Ethiopia,II,Federal or national ministry or agency,ETH,2279.0,16877,Abijatta-Shalla,26
+3911.606173,35.806,5.878,2016,504.0,159.0,318.0,Ethiopia,II,Federal or national ministry or agency,ETH,2280.0,38,Omo,21
+2322.776092,39.72,6.79,2016,8438.0,6651.0,5921.0,Ethiopia,II,Federal or national ministry or agency,ETH,2281.0,4165,Bale Mountains National Park,24
+2322.776092,39.72,6.79,2017,4165.0,8438.0,6651.0,Ethiopia,II,Federal or national ministry or agency,ETH,2281.0,807,Bale Mountains National Park,25
+165.112325,37.539,0.614,2016,8500.0,15400.0,13500.0,Kenya,II,Federal or national ministry or agency,KEN,2298.0,10800,Samburu,31
+165.112325,37.539,0.614,2017,10800.0,8500.0,15400.0,Kenya,II,Federal or national ministry or agency,KEN,2298.0,11100,Samburu,32
+871.6593722,46.733,-24.757,2016,302.0,217.0,156.0,Madagascar,II,Not Reported,MDG,2303.0,280,Andohahela,15
+871.6593722,46.733,-24.757,2017,280.0,302.0,217.0,Madagascar,II,Not Reported,MDG,2303.0,218,Andohahela,16
+752.8149036,49.709,-14.44,2016,1474.0,1399.0,1362.0,Madagascar,II,Not Reported,MDG,2305.0,1370,Marojejy,16
+752.8149036,49.709,-14.44,2017,1370.0,1474.0,1399.0,Madagascar,II,Not Reported,MDG,2305.0,1256,Marojejy,17
+2631.972968,43.981,-24.39,2016,1267.0,1093.0,1186.0,Madagascar,II,Not Reported,MDG,2307.0,1409,Tsimanampesotse,13
+2631.972968,43.981,-24.39,2017,1409.0,1267.0,1093.0,Madagascar,II,Not Reported,MDG,2307.0,470,Tsimanampesotse,14
+538.3045255,46.929,-22.229,2016,3281.0,3180.0,3156.0,Madagascar,II,Not Reported,MDG,2308.0,2532,Andringitra,16
+538.3045255,46.929,-22.229,2017,2532.0,3281.0,3180.0,Madagascar,II,Not Reported,MDG,2308.0,2574,Andringitra,17
+379.4551933,45.342,-16.467,2016,63.0,167.0,113.0,Madagascar,VI,Not Reported,MDG,2309.0,139,Namoroka,12
+379.4551933,45.342,-16.467,2017,139.0,63.0,167.0,Madagascar,VI,Not Reported,MDG,2309.0,223,Namoroka,13
+41.4520614,49.215,-17.897,2016,0.0,0.0,0.0,Madagascar,Ia,Government-delegated management,MDG,2310.0,0,Betampona,14
+17.90258169,48.323,-13.409,2017,4238.0,5197.0,3281.0,Madagascar,II,Federal or national ministry or agency,MDG,2311.0,4822,Lokobe,1
+1134.798947,45.275,-22.449,2016,25723.0,25178.0,28375.0,Madagascar,II,Not Reported,MDG,2312.0,29248,Isalo,22
+1134.798947,45.275,-22.449,2017,29248.0,25723.0,25178.0,Madagascar,II,Not Reported,MDG,2312.0,32867,Isalo,23
+587.202292,49.164,-12.551,2016,10831.0,9902.0,10770.0,Madagascar,II,Not Reported,MDG,2314.0,11114,Montagne d'Ambre,22
+587.202292,49.164,-12.551,2017,11114.0,10831.0,9902.0,Madagascar,II,Not Reported,MDG,2314.0,9898,Montagne d'Ambre,23
+933.5651154,34.57157403,-16.2208592,2016,2227.0,1706.0,1003.0,Malawi,II,Federal or national ministry or agency,MWI,2315.0,2982,Lengwe,4
+933.5651154,34.57157403,-16.2208592,2017,2982.0,2227.0,1706.0,Malawi,II,Federal or national ministry or agency,MWI,2315.0,2666,Lengwe,5
+508.2409488,35.33616351,-14.8648939,2016,3739.0,37682.0,35000.0,Malawi,II,Government-delegated management,MWI,2316.0,12945,Liwonde,3
+508.2409488,35.33616351,-14.8648939,2017,12945.0,3739.0,37682.0,Malawi,II,Government-delegated management,MWI,2316.0,16384,Liwonde,4
+1796.091824,34.03459422,-12.8713626,2016,224.0,7988.0,6587.0,Malawi,IV,Government-delegated management,MWI,2318.0,1029,Nkhota-kota,3
+1796.091824,34.03459422,-12.8713626,2017,1029.0,224.0,7988.0,Malawi,IV,Government-delegated management,MWI,2318.0,1040,Nkhota-kota,4
+708.7740204,34.6164645,-15.9193145,2016,7318.0,8012.0,7614.0,Malawi,IV,Government-delegated management,MWI,2319.0,8018,Majete,9
+708.7740204,34.6164645,-15.9193145,2017,8018.0,7318.0,8012.0,Malawi,IV,Government-delegated management,MWI,2319.0,9180,Majete,10
+346.1657203,35.01735869,-16.7132024,2016,45.0,38.0,198.0,Malawi,IV,Federal or national ministry or agency,MWI,2320.0,96,Mwabvi,4
+346.1657203,35.01735869,-16.7132024,2017,96.0,45.0,38.0,Malawi,IV,Federal or national ministry or agency,MWI,2320.0,89,Mwabvi,5
+186.8622941,24.53693736,-32.2536957,2016,37326.0,32470.0,34589.0,South Africa,Not Reported,Federal or national ministry or agency,ZAF,4035.0,42617,Camdeboo National Park,7
+186.8622941,24.53693736,-32.2536957,2017,42617.0,37326.0,32470.0,South Africa,Not Reported,Federal or national ministry or agency,ZAF,4035.0,41432,Camdeboo National Park,8
+987.5265838,33.44751235,-11.0106539,2016,1180.0,1414.0,1320.0,Malawi,IV,Federal or national ministry or agency,MWI,4648.0,1341,Vwaza Marsh,4
+987.5265838,33.44751235,-11.0106539,2017,1341.0,1180.0,1414.0,Malawi,IV,Federal or national ministry or agency,MWI,4648.0,1562,Vwaza Marsh,5
+3482.490256,-7.125,5.72,2017,165.0,179.0,136.0,Côte dIvoire,Not Applicable,Government-delegated management,CIV,5003.0,207,Tai National Park,1
+26.53238451,48.43,-18.928,2016,25976.0,25743.0,25684.0,Madagascar,II,Not Reported,MDG,5021.0,29819,Analamazaotra,22
+26.53238451,48.43,-18.928,2017,29819.0,25976.0,25743.0,Madagascar,II,Not Reported,MDG,5021.0,31168,Analamazaotra,23
+751.4200649,49.478,-12.794,2016,7.0,3.0,25.0,Madagascar,IV,Not Reported,MDG,5022.0,9,Analamerana,15
+485.2332815,49.136,-12.906,2016,8491.0,9843.0,12643.0,Madagascar,IV,Not Reported,MDG,5024.0,8540,Ankarana,19
+485.2332815,49.136,-12.906,2017,8540.0,8491.0,9843.0,Madagascar,IV,Not Reported,MDG,5024.0,7475,Ankarana,20
+644.1533814,48.378,-14.018,2016,9.0,0.0,4.0,Madagascar,IV,Not Reported,MDG,5026.0,0,Manongarivo,14
+644.1533814,48.378,-14.018,2017,0.0,9.0,0.0,Madagascar,IV,Not Reported,MDG,5026.0,13,Manongarivo,15
+524.4031573,46.473,-23.379,2016,0.0,0.0,0.0,Madagascar,IV,Not Reported,MDG,5027.0,0,Kalambatrika,9
+524.4031573,46.473,-23.379,2017,0.0,0.0,0.0,Madagascar,IV,Not Reported,MDG,5027.0,0,Kalambatrika,10
+237.3185119,47.731,-23.039,2016,41.0,37.0,52.0,Madagascar,IV,Not Reported,MDG,5028.0,0,Manombo,13
+237.3185119,47.731,-23.039,2017,0.0,41.0,37.0,Madagascar,IV,Not Reported,MDG,5028.0,42,Manombo,14
+207.3834219,44.52,-20.18,2016,70.0,56.0,112.0,Madagascar,IV,Not Reported,MDG,5040.0,0,Andranomena,14
+207.3834219,44.52,-20.18,2017,0.0,70.0,56.0,Madagascar,IV,Not Reported,MDG,5040.0,138,Andranomena,15
+63.67507535,45.171,-25.57,2016,415.0,331.0,355.0,Madagascar,IV,Not Reported,MDG,5041.0,417,Cap Sainte Marie,19
+63.67507535,45.171,-25.57,2017,417.0,415.0,331.0,Madagascar,IV,Not Reported,MDG,5041.0,407,Cap Sainte Marie,20
+52.18166188,0.06902988,5.9095457,2016,15269.0,37200.0,15400.0,Ghana,VI,Federal or national ministry or agency,GHA,5151.0,13880,Shai Hills Resource Reserve,9
+52.18166188,0.06902988,5.9095457,2017,13880.0,15269.0,37200.0,Ghana,VI,Federal or national ministry or agency,GHA,5151.0,20684,Shai Hills Resource Reserve,10
+78.31858175,0.45785391,6.4359056,2016,167.0,272.0,325.0,Ghana,VI,Federal or national ministry or agency,GHA,5152.0,138,Kalakpa Resource Reserve,9
+78.31858175,0.45785391,6.4359056,2017,138.0,167.0,272.0,Ghana,VI,Federal or national ministry or agency,GHA,5152.0,130,Kalakpa Resource Reserve,10
+559.3264323,-2.15348466,10.5241465,2016,1.0,10.0,20.0,Ghana,VI,Federal or national ministry or agency,GHA,5153.0,0,Gbele,9
+559.3264323,-2.15348466,10.5241465,2017,0.0,1.0,10.0,Ghana,VI,Federal or national ministry or agency,GHA,5153.0,7,Gbele,10
+77.53575409,-1.1877629,6.995694,2016,275.0,231.0,111.0,Ghana,IV,Federal or national ministry or agency,GHA,5155.0,404,Bomfobiri,9
+77.53575409,-1.1877629,6.995694,2017,404.0,275.0,231.0,Ghana,IV,Federal or national ministry or agency,GHA,5155.0,79,Bomfobiri,10
+457.0744506,29.50221496,-1.4352597,2016,27111.0,27885.0,25199.0,Rwanda,Not Applicable,Not Reported,RWA,5190.0,32743,Volcanoes National Park (PNV),40
+457.0744506,29.50221496,-1.4352597,2017,32743.0,27111.0,27885.0,Rwanda,Not Applicable,Not Reported,RWA,5190.0,35567,Volcanoes National Park (PNV),41
+171.6404622,47.305,-18.159,2016,397.0,1046.0,437.0,Madagascar,IV,Not Reported,MDG,6932.0,430,Ambohitantely,16
+171.6404622,47.305,-18.159,2017,430.0,397.0,1046.0,Madagascar,IV,Not Reported,MDG,6932.0,116,Ambohitantely,17
+1142.286845,38.73972575,-5.9687779,2016,22997.0,18569.0,14709.0,Tanzania,Not Reported,Federal or national ministry or agency,TZA,7434.0,22270,Saadani National Park,6
+1142.286845,38.73972575,-5.9687779,2017,22270.0,22997.0,18569.0,Tanzania,Not Reported,Federal or national ministry or agency,TZA,7434.0,21133,Saadani National Park,7
+68.16698214,36.323,-0.88,2016,120200.0,114100.0,89000.0,Kenya,II,Federal or national ministry or agency,KEN,7506.0,154400,Hell's Gate,25
+68.16698214,36.323,-0.88,2017,154400.0,120200.0,114100.0,Kenya,II,Federal or national ministry or agency,KEN,7506.0,206500,Hell's Gate,26
+1585.44349,29.90541207,-6.2198342,2016,1067.0,955.0,1094.0,Tanzania,II,Federal or national ministry or agency,TZA,7521.0,856,Mahale Mountain National Park,12
+1585.44349,29.90541207,-6.2198342,2017,856.0,1067.0,955.0,Tanzania,II,Federal or national ministry or agency,TZA,7521.0,1134,Mahale Mountain National Park,13
+4370.325171,17.33000921,-27.8540311,2017,53729.0,52729.0,28195.0,Namibia,II,Federal or national ministry or agency,NAM,8785.0,54729,/Ai-/Ais,1
+1025.453556,29.28757863,-2.5321763,2016,8817.0,9140.0,6902.0,Rwanda,IV,Federal or national ministry or agency,RWA,9148.0,13644,Nyungwe National Park,26
+1025.453556,29.28757863,-2.5321763,2017,13644.0,8817.0,9140.0,Rwanda,IV,Federal or national ministry or agency,RWA,9148.0,14415,Nyungwe National Park,27
+77.74762918,44.583,-23.68,2016,31.0,25.0,31.0,Madagascar,IV,Not Reported,MDG,10634.0,64,Beza Mahafaly,19
+77.74762918,44.583,-23.68,2017,64.0,31.0,25.0,Madagascar,IV,Not Reported,MDG,10634.0,31,Beza Mahafaly,20
+53.38729304,38.291,7.168,2016,752.0,1460.0,1167.0,Ethiopia,II,Federal or national ministry or agency,ETH,10739.0,813,Senkelle Swayne's Hartebeest,3
+53.38729304,38.291,7.168,2017,813.0,752.0,1460.0,Ethiopia,II,Federal or national ministry or agency,ETH,10739.0,216,Senkelle Swayne's Hartebeest,4
+73.55341229,34.8877108,-14.0715252,2016,6663.0,5154.0,5526.0,Malawi,Not Applicable,Not Reported,MWI,10904.0,7164,Lake Malawi,6
+73.55341229,34.8877108,-14.0715252,2017,7164.0,6663.0,5154.0,Malawi,Not Applicable,Not Reported,MWI,10904.0,8559,Lake Malawi,7
+0.0,-4.13,11.632,2016,328.0,247.0,81.0,Burkina Faso,Not Applicable,Not Reported,BFA,12471.0,725,Forêt classée de la mare aux hippopotames,3
+0.0,-4.13,11.632,2017,725.0,328.0,247.0,Burkina Faso,Not Applicable,Not Reported,BFA,12471.0,816,Forêt classée de la mare aux hippopotames,4
+4404.083953,33.613,7.999,2016,101.0,86.0,220.0,Ethiopia,II,Federal or national ministry or agency,ETH,13704.0,52,Gambella,9
+20.07897799,39.762,-3.99,2016,26200.0,27400.0,36800.0,Kenya,Not Reported,Federal or national ministry or agency,KEN,14013.0,29500,Mombasa,25
+20.07897799,39.762,-3.99,2017,29500.0,26200.0,27400.0,Kenya,Not Reported,Federal or national ministry or agency,KEN,14013.0,32200,Mombasa,26
+365.6625539,18.14921808,-33.1647698,2016,242317.0,210396.0,223739.0,South Africa,Not Reported,Federal or national ministry or agency,ZAF,17368.0,276755,West Coast National Park,12
+365.6625539,18.14921808,-33.1647698,2017,276755.0,242317.0,210396.0,South Africa,Not Reported,Federal or national ministry or agency,ZAF,17368.0,340918,West Coast National Park,13
+754.9375463,37.35026361,-3.0512537,2016,44366.0,55231.0,53254.0,Tanzania,Not Applicable,Not Reported,TZA,17761.0,47401,Kilimanjaro National Park,12
+754.9375463,37.35026361,-3.0512537,2017,47401.0,44366.0,55231.0,Tanzania,Not Applicable,Not Reported,TZA,17761.0,50503,Kilimanjaro National Park,13
+3860.227694,20.78430637,-18.8054113,2017,1865.0,1628.0,2769.0,Namibia,II,Federal or national ministry or agency,NAM,17999.0,2089,Khaudum,1
+41.35485628,16.97744887,-22.0006603,2017,6762.0,9666.0,13783.0,Namibia,V,Federal or national ministry or agency,NAM,18004.0,7622,Von Bach,1
+244.2304149,17.76690082,-24.5012143,2017,22725.0,13245.0,12807.0,Namibia,V,Federal or national ministry or agency,NAM,18005.0,19348,Hardap,1
+329.4303208,29.725,-1.055,2016,16476.0,20611.0,21695.0,Uganda,II,Federal or national ministry or agency,UGA,18437.0,19522,Bwindi Impenetrable National Park,16
+329.4303208,29.725,-1.055,2017,19522.0,16476.0,20611.0,Uganda,II,Federal or national ministry or agency,UGA,18437.0,26576,Bwindi Impenetrable National Park,17
+1001.211817,29.978,0.39,2016,3343.0,2758.0,2724.0,Uganda,II,Federal or national ministry or agency,UGA,18438.0,3192,Rwenzori Mountains National Park,23
+1001.211817,29.978,0.39,2017,3192.0,3343.0,2758.0,Uganda,II,Federal or national ministry or agency,UGA,18438.0,3633,Rwenzori Mountains National Park,24
+8839.562908,42.491,8.571,2016,15.0,293.0,244.0,Ethiopia,II,Sub-national ministry or agency,ETH,18439.0,130,Babile Elephant,2
+8839.562908,42.491,8.571,2017,130.0,15.0,293.0,Ethiopia,II,Sub-national ministry or agency,ETH,18439.0,31,Babile Elephant,3
+1906.576226,36.67713003,-7.7853516,2016,9914.0,9519.0,7131.0,Tanzania,II,Federal or national ministry or agency,TZA,19297.0,8316,Udzungwa Mountains National Park,13
+1906.576226,36.67713003,-7.7853516,2017,8316.0,9914.0,9519.0,Tanzania,II,Federal or national ministry or agency,TZA,19297.0,7885,Udzungwa Mountains National Park,14
+52.18329917,36.464,-0.927,2016,53300.0,50700.0,43600.0,Kenya,II,Federal or national ministry or agency,KEN,19562.0,64500,Mt. Longonot,13
+52.18329917,36.464,-0.927,2017,64500.0,53300.0,50700.0,Kenya,II,Federal or national ministry or agency,KEN,19562.0,88000,Mt. Longonot,14
+7024.077566,38.136,-3.325,2016,31800.0,51000.0,68800.0,Kenya,II,Federal or national ministry or agency,KEN,19564.0,50200,Tsavo West,49
+7024.077566,38.136,-3.325,2017,50200.0,31800.0,51000.0,Kenya,II,Federal or national ministry or agency,KEN,19564.0,55300,Tsavo West,50
+42.9758457,39.966,-3.355,2016,24300.0,35100.0,36300.0,Kenya,Not Reported,Federal or national ministry or agency,KEN,19566.0,33900,Watamu,24
+42.9758457,39.966,-3.355,2017,33900.0,24300.0,35100.0,Kenya,Not Reported,Federal or national ministry or agency,KEN,19566.0,43500,Watamu,25
+3110.618972,47.027,-23.643,2016,0.0,0.0,0.0,Madagascar,II,Not Reported,MDG,20272.0,0,Befotaka Midongy,10
+3110.618972,47.027,-23.643,2017,0.0,0.0,0.0,Madagascar,II,Not Reported,MDG,20272.0,0,Befotaka Midongy,11
+807.4729702,44.765,-22.686,2016,2846.0,3183.0,2822.0,Madagascar,II,Not Reported,MDG,20273.0,3315,Zombitse Vohibasia,11
+807.4729702,44.765,-22.686,2017,3315.0,2846.0,3183.0,Madagascar,II,Not Reported,MDG,20273.0,3491,Zombitse Vohibasia,12
+728.3485505,47.454,-21.217,2016,20084.0,20871.0,21032.0,Madagascar,II,Not Reported,MDG,20287.0,24234,Ranomafana,22
+728.3485505,47.454,-21.217,2017,24234.0,20084.0,20871.0,Madagascar,II,Not Reported,MDG,20287.0,25937,Ranomafana,23
+18409.97156,-16.404,20.078,2016,1580.0,1821.0,1283.0,Mauritania,Not Applicable,Not Reported,MRT,20388.0,1694,Banc d'Arguin National Park,9
+18409.97156,-16.404,20.078,2017,1694.0,1580.0,1821.0,Mauritania,Not Applicable,Not Reported,MRT,20388.0,1735,Banc d'Arguin National Park,10
+324.8758678,49.728,-16.435,2016,115.0,133.0,98.0,Madagascar,II,Collaborative governance,MDG,26072.0,63,Mananara Nord,13
+324.8758678,49.728,-16.435,2017,63.0,115.0,133.0,Madagascar,II,Collaborative governance,MDG,26072.0,57,Mananara Nord,14
+212.1516217,-1.35187924,5.4291375,2016,105445.0,157333.0,166022.0,Ghana,II,Federal or national ministry or agency,GHA,26460.0,133100,Kakum National Park,14
+212.1516217,-1.35187924,5.4291375,2017,133100.0,105445.0,157333.0,Ghana,II,Federal or national ministry or agency,GHA,26460.0,111910,Kakum National Park,15
+2384.538703,3.903,8.583,2016,3875.0,3625.0,1687.0,Nigeria,II,Federal or national ministry or agency,NGA,26625.0,1940,Old Oyo,8
+2384.538703,3.903,8.583,2017,1940.0,3875.0,3625.0,Nigeria,II,Federal or national ministry or agency,NGA,26625.0,915,Old Oyo,9
+1117.481527,34.51,1.19,2016,2669.0,2314.0,2096.0,Uganda,II,Federal or national ministry or agency,UGA,28175.0,3335,Mt Elgon Nature Reserve,16
+1117.481527,34.51,1.19,2017,3335.0,2669.0,2314.0,Uganda,II,Federal or national ministry or agency,UGA,28175.0,4391,Mt Elgon Nature Reserve,17
+719.6082885,23.56811704,-18.0806336,2017,4319.0,2659.0,1175.0,Namibia,II,Federal or national ministry or agency,NAM,30051.0,3455,Mudumu,1
+339.5378495,23.66019606,-18.392155,2017,5561.0,4521.0,957.0,Namibia,II,Federal or national ministry or agency,NAM,30052.0,4711,Nkasa Rupara,1
+1702.726379,17.13438595,-28.3307228,2016,6400.0,5689.0,6429.0,South Africa,Not Reported,Federal or national ministry or agency,ZAF,30851.0,6989,Richterserveld National park,12
+1702.726379,17.13438595,-28.3307228,2017,6989.0,6400.0,5689.0,South Africa,Not Reported,Federal or national ministry or agency,ZAF,30851.0,6635,Richterserveld National park,13
+3415.84104,16.191,2.978,2017,542.0,92.0,37.0,Central African Republic,VI,Not Reported,CAF,31459.0,236,Dzanga-Sangha,1
+1434.997922,19.98948228,-32.2785665,2016,5837.0,5305.0,5251.0,South Africa,Not Reported,Federal or national ministry or agency,ZAF,32816.0,5184,Tankwa-Karoo National Park,11
+1434.997922,19.98948228,-32.2785665,2017,5184.0,5837.0,5305.0,South Africa,Not Reported,Federal or national ministry or agency,ZAF,32816.0,5904,Tankwa-Karoo National Park,12
+29.81301268,34.95475355,-15.7391984,2017,2173.0,2502.0,2283.0,Malawi,Not Reported,Not Reported,MWI,33165.0,2692,Michiru,1
+3.47847969,24.763,57.035,2017,104.0,22.0,110.0,Ethiopia,IV,Federal or national ministry or agency,ETH,37082.0,4,Mazie Kangari,1
+794.0079413,30.36,0.34,2016,10463.0,12097.0,10834.0,Uganda,II,Federal or national ministry or agency,UGA,40002.0,11760,Kibale National Park,12
+794.0079413,30.36,0.34,2017,11760.0,10463.0,12097.0,Uganda,II,Federal or national ministry or agency,UGA,40002.0,15728,Kibale National Park,13
+222.2087902,30.1011,0.8396,2016,10389.0,4824.0,5752.0,Uganda,II,Federal or national ministry or agency,UGA,40042.0,8214,Semuliki National Park,16
+222.2087902,30.1011,0.8396,2017,8214.0,10389.0,4824.0,Uganda,II,Federal or national ministry or agency,UGA,40042.0,12850,Semuliki National Park,17
+376.6756112,-2.60369018,5.2530523,2016,801.0,588.0,1118.0,Ghana,VI,Federal or national ministry or agency,GHA,40826.0,1237,Ankasa,9
+376.6756112,-2.60369018,5.2530523,2017,1237.0,801.0,588.0,Ghana,VI,Federal or national ministry or agency,GHA,40826.0,1156,Ankasa,10
+17.63556468,-1.68291742,6.7324925,2016,101.0,160.0,375.0,Ghana,Not Reported,Not Reported,GHA,67965.0,92,Owabi,9
+17.63556468,-1.68291742,6.7324925,2017,92.0,101.0,160.0,Ghana,Not Reported,Not Reported,GHA,67965.0,88,Owabi,10
+0.0,-0.643836073,5.327882445,2016,62.0,47.0,68.0,Ghana,Not Reported,Not Reported,GHA,67966.0,38,Muni Pomadzi,9
+0.0,-0.643836073,5.327882445,2017,38.0,62.0,47.0,Ghana,Not Reported,Not Reported,GHA,67966.0,31,Muni Pomadzi,10
+380.8084915,0.62431871,8.3781128,2016,151.0,232.0,433.0,Ghana,II,Federal or national ministry or agency,GHA,68788.0,501,Kyabobo National Park,9
+380.8084915,0.62431871,8.3781128,2017,501.0,151.0,232.0,Ghana,II,Federal or national ministry or agency,GHA,68788.0,357,Kyabobo National Park,10
+586.1854332,27.62073145,-24.3965842,2016,23926.0,19591.0,24043.0,South Africa,Not Reported,Joint governance,ZAF,116257.0,24475,Marakele National Park,12
+586.1854332,27.62073145,-24.3965842,2017,24475.0,23926.0,19591.0,South Africa,Not Reported,Joint governance,ZAF,116257.0,23165,Marakele National Park,13
+222.8765582,18.40777538,-34.1444526,2016,2677767.0,2586243.0,2470700.0,South Africa,Not Reported,Federal or national ministry or agency,ZAF,300408.0,2749892,Table Mountain National Park,12
+222.8765582,18.40777538,-34.1444526,2017,2749892.0,2677767.0,2586243.0,South Africa,Not Reported,Federal or national ministry or agency,ZAF,300408.0,3382101,Table Mountain National Park,13
+210.3236482,19.81237531,-34.7311026,2016,27206.0,14597.0,24212.0,South Africa,Not Reported,Federal or national ministry or agency,ZAF,301881.0,32325,Agulhas National Park,11
+210.3236482,19.81237531,-34.7311026,2017,32325.0,27206.0,14597.0,South Africa,Not Reported,Federal or national ministry or agency,ZAF,301881.0,35407,Agulhas National Park,12
+2971.870259,44.001,-20.914,2016,210.0,249.0,210.0,Madagascar,II,Not Reported,MDG,303700.0,181,Kirindy Mite,13
+2971.870259,44.001,-20.914,2017,181.0,210.0,249.0,Madagascar,II,Not Reported,MDG,303700.0,516,Kirindy Mite,14
+2316.763154,44.774,-18.677,2016,8078.0,10220.0,9561.0,Madagascar,II,Not Reported,MDG,303702.0,16759,Bemaraha,16
+2316.763154,44.774,-18.677,2017,16759.0,8078.0,10220.0,Madagascar,II,Not Reported,MDG,303702.0,21333,Bemaraha,17
+1363.872997,17.51614424,-30.2453569,2016,17363.0,15705.0,15885.0,South Africa,Not Reported,Federal or national ministry or agency,ZAF,308685.0,21228,Namaqua National Park,12
+1363.872997,17.51614424,-30.2453569,2017,21228.0,17363.0,15705.0,South Africa,Not Reported,Federal or national ministry or agency,ZAF,308685.0,18542,Namaqua National Park,13
+152.3630166,29.35408523,-22.2178227,2016,35900.0,30448.0,33178.0,South Africa,Not Reported,Federal or national ministry or agency,ZAF,308687.0,39259,Mapungubwe,12
+152.3630166,29.35408523,-22.2178227,2017,39259.0,35900.0,30448.0,South Africa,Not Reported,Federal or national ministry or agency,ZAF,308687.0,37956,Mapungubwe,13
+38.80221471,29.647,-1.3723,2016,2648.0,3033.0,3289.0,Uganda,II,Federal or national ministry or agency,UGA,313109.0,3840,Mgahinga Gorilla,16
+38.80221471,29.647,-1.3723,2017,3840.0,2648.0,3033.0,Uganda,II,Federal or national ministry or agency,UGA,313109.0,5505,Mgahinga Gorilla,17
+422.204662,19.11485425,-18.7116352,2017,228.0,0.0,0.0,Namibia,Not Reported,Federal or national ministry or agency,NAM,317125.0,318,Mangetti,1
+464.7358196,33.85497812,-9.0876408,2016,662.0,642.0,433.0,Tanzania,Not Reported,Federal or national ministry or agency,TZA,350003.0,406,Kitulo National Park,6
+464.7358196,33.85497812,-9.0876408,2017,406.0,662.0,642.0,Tanzania,Not Reported,Federal or national ministry or agency,TZA,350003.0,526,Kitulo National Park,7
+2367.929609,43.449,-22.263,2016,0.0,0.0,59.0,Madagascar,II,Not Reported,MDG,354012.0,0,Mikea,11
+2367.929609,43.449,-22.263,2017,0.0,0.0,0.0,Madagascar,II,Not Reported,MDG,354012.0,0,Mikea,12
+692.4990991,48.815,-17.65,2016,73.0,95.0,77.0,Madagascar,II,Not Reported,MDG,354013.0,40,Zahamena,14
+692.4990991,48.815,-17.65,2017,40.0,73.0,95.0,Madagascar,II,Not Reported,MDG,354013.0,38,Zahamena,15
+84.60538183,36.137,0.241,2016,71400.0,80500.0,91500.0,Kenya,Not Reported,Not Reported,KEN,900591.0,90800,Lake Bogoria,34
+84.60538183,36.137,0.241,2017,90800.0,71400.0,80500.0,Kenya,Not Reported,Not Reported,KEN,900591.0,67600,Lake Bogoria,35
+0.0,47.717,-14.242,2016,70.0,134.0,233.0,Madagascar,Not Applicable,Not Reported,MDG,900667.0,31,Sahamalaza - Iles Radama,10
+0.0,47.717,-14.242,2017,31.0,70.0,134.0,Madagascar,Not Applicable,Not Reported,MDG,900667.0,127,Sahamalaza - Iles Radama,11
+8158.707531,1.048,11.561,2016,166.0,310.0,141.0,Burkina Faso,Not Reported,Not Reported,BFA,555542687.0,9,Parc National d'Arly,3
+8158.707531,1.048,11.561,2017,9.0,166.0,310.0,Burkina Faso,Not Reported,Not Reported,BFA,555542687.0,625,Parc National d'Arly,4
+82.92863713,0.51542559,5.812489,2016,87.0,107.0,222.0,Ghana,Not Applicable,Not Reported,GHA,555547583.0,101,Songor,9
+82.92863713,0.51542559,5.812489,2017,101.0,87.0,107.0,Ghana,Not Applicable,Not Reported,GHA,555547583.0,56,Songor,10
+259.8347777,24.36889701,-29.109725,2016,17626.0,19691.0,20438.0,South Africa,Not Reported,Federal or national ministry or agency,ZAF,555563463.0,17182,Mokala National Park,11
+259.8347777,24.36889701,-29.109725,2017,17182.0,17626.0,19691.0,South Africa,Not Reported,Federal or national ministry or agency,ZAF,555563463.0,17691,Mokala National Park,12
+143.1526633,24.560612,-32.2578933,2016,38618.0,35285.0,35187.0,South Africa,Not Reported,Federal or national ministry or agency,ZAF,555563860.0,40548,Karoo National Park,11
+143.1526633,24.560612,-32.2578933,2017,40548.0,38618.0,35285.0,South Africa,Not Reported,Federal or national ministry or agency,ZAF,555563860.0,39678,Karoo National Park,12
+0.280748646,34.746,-0.118,2016,212100.0,227600.0,222300.0,Kenya,IV,Federal or national ministry or agency,KEN,555622001.0,256000,Kisumu Impala,21
+0.280748646,34.746,-0.118,2017,256000.0,212100.0,227600.0,Kenya,IV,Federal or national ministry or agency,KEN,555622001.0,200200,Kisumu Impala,22
+2.226391656,32.88800316,-2.5490937,2016,13545.0,10637.0,5150.0,Tanzania,Not Reported,Federal or national ministry or agency,TZA,555623797.0,11566,Saanane National Park,6
+2.226391656,32.88800316,-2.5490937,2017,11566.0,13545.0,10637.0,Tanzania,Not Reported,Federal or national ministry or agency,TZA,555623797.0,10562,Saanane National Park,7
+472.4754575,21.73286761,-18.2098216,2016,24115.0,17000.0,9370.0,Namibia,Not Reported,Not Reported,NAM,555624128.0,26636,Bwabwata National Park Mahango Core Area,1
+472.4754575,21.73286761,-18.2098216,2017,26636.0,24115.0,17000.0,Namibia,Not Reported,Not Reported,NAM,555624128.0,27945,Bwabwata National Park Mahango Core Area,2
+1943.260712,47.74,-20.187,2016,0.0,0.0,0.0,Madagascar,Not Reported,Local communities,MDG,555697917.0,0,Marolambo,11
+1943.260712,47.74,-20.187,2017,0.0,0.0,0.0,Madagascar,Not Reported,Local communities,MDG,555697917.0,0,Marolambo,12
+3232.421428,49.003,-12.223,2016,516.0,164.0,482.0,Madagascar,Not Reported,Local communities,MDG,555697918.0,552,Nosy Hara,6
+3232.421428,49.003,-12.223,2017,552.0,516.0,164.0,Madagascar,Not Reported,Local communities,MDG,555697918.0,1146,Nosy Hara,7
+7.927193002,48.236,-13.482,2016,27365.0,27604.0,22051.0,Madagascar,Not Reported,Local communities,MDG,555697919.0,37041,Nosy Tanihely,10
+7.927193002,48.236,-13.482,2017,37041.0,27365.0,27604.0,Madagascar,Not Reported,Local communities,MDG,555697919.0,38319,Nosy Tanihely,11
+987.7020845,-1.453,11.134,2016,2103.0,4628.0,4512.0,Burkina Faso,Not Reported,Not Reported,BFA,555705178.0,3114,Gibier de Nazinga,3
+987.7020845,-1.453,11.134,2017,3114.0,2103.0,4628.0,Burkina Faso,Not Reported,Not Reported,BFA,555705178.0,4021,Gibier de Nazinga,4
+629.3318404,-2.931,11.634,2016,214.0,237.0,293.0,Burkina Faso,II,Not Reported,BFA,555705197.0,27,Deux Balé,3
+629.3318404,-2.931,11.634,2017,27.0,214.0,237.0,Burkina Faso,II,Not Reported,BFA,555705197.0,239,Deux Balé,4
